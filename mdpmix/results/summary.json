@@ -1,0 +1,190 @@
+{
+  "paper": "Kausik, Tan & Tewari (2023) - ICML 2023 Short Oral",
+  "config": {
+    "seed": 42,
+    "trials": 5,
+    "n_traj_per_k": 60
+  },
+  "regimes": {
+    "fast_mixing_K3_S12": {
+      "K": 3,
+      "n_states": 12,
+      "persistence": 0.25,
+      "lambda2_per_component": [
+        0.7181,
+        0.6498,
+        0.6461
+      ],
+      "t_mix_eps025_per_component": [
+        4,
+        3,
+        4
+      ],
+      "max_t_mix": 4
+    },
+    "slow_mixing_K4_S15": {
+      "K": 4,
+      "n_states": 15,
+      "persistence": 0.65,
+      "lambda2_per_component": [
+        0.7837,
+        0.7257,
+        0.7364,
+        0.7291
+      ],
+      "t_mix_eps025_per_component": [
+        5,
+        5,
+        5,
+        6
+      ],
+      "max_t_mix": 6
+    }
+  },
+  "aggregated": [
+    {
+      "regime": "fast_mixing_K3_S12",
+      "horizon": 20,
+      "max_t_mix": 4,
+      "acc_subspace": 0.6900000000000001,
+      "acc_noproj": 0.6733333333333333,
+      "acc_subspace_em": 0.8211111111111112,
+      "acc_random_em": 0.7168888888888889,
+      "frob_subspace_em": 0.4864383732795671,
+      "frob_random_em": 0.6171122083571079,
+      "time_ms": 414.00904157198966
+    },
+    {
+      "regime": "fast_mixing_K3_S12",
+      "horizon": 40,
+      "max_t_mix": 4,
+      "acc_subspace": 0.9233333333333332,
+      "acc_noproj": 0.9016666666666667,
+      "acc_subspace_em": 0.9833333333333334,
+      "acc_random_em": 0.7797777777777777,
+      "frob_subspace_em": 0.2259319593405535,
+      "frob_random_em": 0.5036513644329454,
+      "time_ms": 37.537069409154356
+    },
+    {
+      "regime": "fast_mixing_K3_S12",
+      "horizon": 60,
+      "max_t_mix": 4,
+      "acc_subspace": 0.9866666666666667,
+      "acc_noproj": 0.9816666666666667,
+      "acc_subspace_em": 1.0,
+      "acc_random_em": 0.8317777777777777,
+      "frob_subspace_em": 0.15882609568952608,
+      "frob_random_em": 0.4032108256113573,
+      "time_ms": 38.52169362362474
+    },
+    {
+      "regime": "fast_mixing_K3_S12",
+      "horizon": 80,
+      "max_t_mix": 4,
+      "acc_subspace": 0.9966666666666667,
+      "acc_noproj": 0.9983333333333334,
+      "acc_subspace_em": 1.0,
+      "acc_random_em": 0.8224444444444444,
+      "frob_subspace_em": 0.1365791698149998,
+      "frob_random_em": 0.4104015780099687,
+      "time_ms": 41.02757936343551
+    },
+    {
+      "regime": "fast_mixing_K3_S12",
+      "horizon": 120,
+      "max_t_mix": 4,
+      "acc_subspace": 1.0,
+      "acc_noproj": 1.0,
+      "acc_subspace_em": 1.0,
+      "acc_random_em": 0.8546666666666667,
+      "frob_subspace_em": 0.11761073602505509,
+      "frob_random_em": 0.34292897321474675,
+      "time_ms": 44.962066411972046
+    },
+    {
+      "regime": "fast_mixing_K3_S12",
+      "horizon": 160,
+      "max_t_mix": 4,
+      "acc_subspace": 1.0,
+      "acc_noproj": 1.0,
+      "acc_subspace_em": 1.0,
+      "acc_random_em": 0.8617777777777779,
+      "frob_subspace_em": 0.09644977641627026,
+      "frob_random_em": 0.32612526673063824,
+      "time_ms": 50.18768501468003
+    },
+    {
+      "regime": "slow_mixing_K4_S15",
+      "horizon": 20,
+      "max_t_mix": 6,
+      "acc_subspace": 0.29500000000000004,
+      "acc_noproj": 0.30625,
+      "acc_subspace_em": 0.28500000000000003,
+      "acc_random_em": 0.4465,
+      "frob_subspace_em": 1.5259563441800998,
+      "frob_random_em": 0.6753584668867813,
+      "time_ms": 76.21845158282667
+    },
+    {
+      "regime": "slow_mixing_K4_S15",
+      "horizon": 40,
+      "max_t_mix": 6,
+      "acc_subspace": 0.355,
+      "acc_noproj": 0.34249999999999997,
+      "acc_subspace_em": 0.5841666666666667,
+      "acc_random_em": 0.5933333333333333,
+      "frob_subspace_em": 0.611030578282543,
+      "frob_random_em": 0.48318768556175656,
+      "time_ms": 79.58850942086428
+    },
+    {
+      "regime": "slow_mixing_K4_S15",
+      "horizon": 60,
+      "max_t_mix": 6,
+      "acc_subspace": 0.41875,
+      "acc_noproj": 0.3125,
+      "acc_subspace_em": 0.6016666666666667,
+      "acc_random_em": 0.6833333333333333,
+      "frob_subspace_em": 0.838545993429378,
+      "frob_random_em": 0.37794005009104004,
+      "time_ms": 85.22768418770283
+    },
+    {
+      "regime": "slow_mixing_K4_S15",
+      "horizon": 80,
+      "max_t_mix": 6,
+      "acc_subspace": 0.54625,
+      "acc_noproj": 0.3725,
+      "acc_subspace_em": 0.7025,
+      "acc_random_em": 0.7013333333333334,
+      "frob_subspace_em": 0.6608949718739796,
+      "frob_random_em": 0.3672984367248146,
+      "time_ms": 88.58172739855945
+    },
+    {
+      "regime": "slow_mixing_K4_S15",
+      "horizon": 120,
+      "max_t_mix": 6,
+      "acc_subspace": 0.79875,
+      "acc_noproj": 0.465,
+      "acc_subspace_em": 0.9025000000000001,
+      "acc_random_em": 0.7721666666666667,
+      "frob_subspace_em": 0.302595771175468,
+      "frob_random_em": 0.30171601507802304,
+      "time_ms": 95.54359060712159
+    },
+    {
+      "regime": "slow_mixing_K4_S15",
+      "horizon": 160,
+      "max_t_mix": 6,
+      "acc_subspace": 0.8462500000000001,
+      "acc_noproj": 0.6925,
+      "acc_subspace_em": 0.8866666666666667,
+      "acc_random_em": 0.7891666666666667,
+      "frob_subspace_em": 0.27584134077853906,
+      "frob_random_em": 0.2836211424720005,
+      "time_ms": 101.43434377387166
+    }
+  ]
+}

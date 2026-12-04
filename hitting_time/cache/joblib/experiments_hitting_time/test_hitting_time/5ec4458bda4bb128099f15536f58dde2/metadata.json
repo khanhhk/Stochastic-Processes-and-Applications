@@ -1,0 +1,1 @@
+{"duration": 0.3387162685394287, "input_args": {"seed": "42", "algorithm": "'exact'", "num_random_walks": "1000", "max_len": "10000", "compute_truth": "True", "**": "{'graph_type': 'karate-club', 'node_strategy': 'first-last'}"}, "time": 1761224410.3431787}

@@ -1,0 +1,83 @@
+{
+  "paper": "Li, Fu & He (2023) - WWW 2023 (EvePPR)",
+  "config": {
+    "alpha": 0.85,
+    "eps_osp": 0.0001,
+    "eps_gs": 0.0001,
+    "pi_iters": 50
+  },
+  "aggregated": [
+    {
+      "scenario": "mathoverflow_onehot",
+      "method": "PowerIteration",
+      "mean_l1_error": 0.0,
+      "mean_l2_error": 0.0,
+      "mean_residual": 1.936625195376908e-06,
+      "mean_time_ms": 13.71224676258862,
+      "mean_speedup": 1.0
+    },
+    {
+      "scenario": "mathoverflow_onehot",
+      "method": "EvePPR",
+      "mean_l1_error": 0.00036111655694045857,
+      "mean_l2_error": 1.9103081051588397e-05,
+      "mean_residual": 7.613970458189482e-05,
+      "mean_time_ms": 23.180026025511324,
+      "mean_speedup": 0.592797491830267
+    },
+    {
+      "scenario": "mathoverflow_onehot",
+      "method": "EvePPR-APP",
+      "mean_l1_error": 0.07772939791281089,
+      "mean_l2_error": 0.0021155086233127177,
+      "mean_residual": 0.058941621912288265,
+      "mean_time_ms": 13.96222822368145,
+      "mean_speedup": 0.982104691730618
+    },
+    {
+      "scenario": "mathoverflow_dense_h",
+      "method": "PowerIteration",
+      "mean_l1_error": 0.0,
+      "mean_l2_error": 0.0,
+      "mean_residual": 1.832266805916793e-06,
+      "mean_time_ms": 13.625670177862048,
+      "mean_speedup": 1.0
+    },
+    {
+      "scenario": "mathoverflow_dense_h",
+      "method": "OSP-only",
+      "mean_l1_error": 0.06419616839577467,
+      "mean_l2_error": 0.0016660359002401773,
+      "mean_residual": 0.0404110947050124,
+      "mean_time_ms": 7.0019443752244115,
+      "mean_speedup": 1.9508644539261428
+    },
+    {
+      "scenario": "mathoverflow_dense_h",
+      "method": "EvePPR-APP",
+      "mean_l1_error": 0.06270815414002046,
+      "mean_l2_error": 0.0015138943204456269,
+      "mean_residual": 0.03952093393298285,
+      "mean_time_ms": 8.149961801245809,
+      "mean_speedup": 1.6791247435563794
+    },
+    {
+      "scenario": "synthetic_ba1000",
+      "method": "PowerIteration",
+      "mean_l1_error": 0.0,
+      "mean_l2_error": 0.0,
+      "mean_residual": 7.424132729153682e-06,
+      "mean_time_ms": 1.3379150186665356,
+      "mean_speedup": 1.0
+    },
+    {
+      "scenario": "synthetic_ba1000",
+      "method": "EvePPR-APP",
+      "mean_l1_error": 0.0032144842203905913,
+      "mean_l2_error": 0.0001381696374281837,
+      "mean_residual": 0.0004792842058096605,
+      "mean_time_ms": 16.378141613677144,
+      "mean_speedup": 0.08257079606715273
+    }
+  ]
+}

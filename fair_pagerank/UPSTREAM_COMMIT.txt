@@ -1,0 +1,3 @@
+Repository: https://github.com/HongLWang/Fair-Pagerank-via-Edge-Rewighting.git
+Commit: 78820188456dc8a0cd5894af1fd487af09f18465
+Paper: Wang, H., Zhou, H., & Gionis, A. (2026). Fairness-aware PageRank via Edge Reweighting. WSDM 2026 (DOI: 10.1145/3773966.3777991).

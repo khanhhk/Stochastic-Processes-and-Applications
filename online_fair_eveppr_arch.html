@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: 960px 350px; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #ffffff; font-family: "DejaVu Sans", Arial, sans-serif; }
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+  </defs>
+
+  <!-- Title Bar -->
+  <text x="480" y="26" text-anchor="middle" fill="#0f172a" font-size="14" font-weight="700">Online Fair-EvePPR: Incremental Fairness-Aware PageRank on Evolving Markov Graphs</text>
+  <text x="480" y="44" text-anchor="middle" fill="#64748b" font-size="10.5">Unifying Warm-Start Transition Inheritance · Primal &amp; Adjoint Offset Propagation (WWW'23) · Projected Gradient Simplex Update (WSDM'26)</text>
+
+  <!-- Box 1: Evolving Graph Input -->
+  <rect x="20" y="74" width="166" height="128" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6"/>
+  <text x="103" y="96" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">1. EVOLVING GRAPH</text>
+  <text x="103" y="118" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Gₜ₋₁ → Gₜ</text>
+  <text x="103" y="138" text-anchor="middle" fill="#475569" font-size="9.8">Raw transition Pₜ (raw)</text>
+  <text x="103" y="155" text-anchor="middle" fill="#475569" font-size="9.8">Group labels G₁,…,Gₖ</text>
+  <text x="103" y="172" text-anchor="middle" fill="#475569" font-size="9.8">Target fairness φ</text>
+  <text x="103" y="190" text-anchor="middle" fill="#0f766e" font-size="9.2" font-weight="700">Prev: (P̂ₜ₋₁, πₜ₋₁, Yₜ₋₁)</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 188 138 L 218 138" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arr-dark)"/>
+
+  <!-- Box 2: Warm-Start Inheritance -->
+  <rect x="222" y="74" width="174" height="128" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.8"/>
+  <text x="309" y="96" text-anchor="middle" fill="#0f766e" font-size="10" font-weight="700">2. WARM-START MATRIX</text>
+  <text x="309" y="118" text-anchor="middle" fill="#115e59" font-size="10.8" font-weight="700">P_warm ← (P̂ₜ₋₁, Pₜ)</text>
+  <text x="309" y="140" text-anchor="middle" fill="#334155" font-size="9.6">Surviving edges: keep P̂ₜ₋₁</text>
+  <text x="309" y="157" text-anchor="middle" fill="#334155" font-size="9.6">New edges: uniform degree</text>
+  <text x="309" y="174" text-anchor="middle" fill="#334155" font-size="9.6">Row-normalize onto C(Pₜ)</text>
+  <text x="309" y="191" text-anchor="middle" fill="#0f766e" font-size="9.2" font-weight="700">Cuts GD iterations ~2×–6×</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 398 138 L 428 138" fill="none" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <!-- Box 3: Dual OSP Optimization Loop -->
+  <rect x="432" y="60" width="318" height="184" rx="12" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="591" y="81" text-anchor="middle" fill="#1d4ed8" font-size="10.5" font-weight="700">3. INCREMENTAL PGD LOOP (PRIMAL + ADJOINT OSP)</text>
+
+  <!-- Sub-box 3A: Primal OSP -->
+  <rect x="448" y="92" width="138" height="68" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="517" y="109" text-anchor="middle" fill="#1e40af" font-size="10" font-weight="700">Primal OSP (π)</text>
+  <text x="517" y="126" text-anchor="middle" fill="#334155" font-size="9.5">q = (1−γ)πP̂ + γv − π</text>
+  <text x="517" y="142" text-anchor="middle" fill="#334155" font-size="9.5">π ← π + Σ((1−γ)P̂)ʲ q</text>
+  <text x="517" y="154" text-anchor="middle" fill="#0f766e" font-size="8.8">stop when ‖r_j‖₁ ≤ ε_osp</text>
+
+  <!-- Sub-box 3B: Adjoint OSP -->
+  <rect x="596" y="92" width="138" height="68" rx="7" fill="#ffffff" stroke="#93c5fd" stroke-width="1.4"/>
+  <text x="665" y="109" text-anchor="middle" fill="#1e40af" font-size="10" font-weight="700">Adjoint OSP (Y)</text>
+  <text x="665" y="126" text-anchor="middle" fill="#334155" font-size="9.5">R₀ = G + (1−γ)YP̂ᵀ − Y</text>
+  <text x="665" y="142" text-anchor="middle" fill="#334155" font-size="9.5">Y ← Y + Σ((1−γ)P̂ᵀ)ʲ R₀</text>
+  <text x="665" y="154" text-anchor="middle" fill="#0f766e" font-size="8.8">stop when ‖R_j‖_∞ ≤ ε_adj</text>
+
+  <!-- Sub-box 3C: Projected Gradient Step -->
+  <rect x="448" y="172" width="286" height="58" rx="7" fill="#1d4ed8"/>
+  <text x="591" y="191" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">Gradient &amp; Simplex / Box Projection</text>
+  <text x="591" y="208" text-anchor="middle" fill="#dbeafe" font-size="9.4">∇L = −πᵢ(φ−Gπ)ᵀYⱼ  →  P̂ᵢ ← Π(P̂ᵢ + η∇ᵢ)</text>
+  <text x="591" y="222" text-anchor="middle" fill="#bfdbfe" font-size="8.8">Exact row-stochastic C(Pₜ) / C'(Pₜ) preserved every step</text>
+
+  <path d="M 517 160 L 517 170" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+  <path d="M 665 160 L 665 170" fill="none" stroke="#1d4ed8" stroke-width="1.6" marker-end="url(#arr-blue)"/>
+
+  <!-- Arrow 3 -> 4 -->
+  <path d="M 752 138 L 782 138" fill="none" stroke="#1d4ed8" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Box 4: Output & Diagnostics -->
+  <rect x="786" y="74" width="154" height="128" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.8"/>
+  <text x="863" y="96" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">4. OUTPUT &amp; CHECKS</text>
+  <text x="863" y="117" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">(P̂_t, π_t, Y_t)</text>
+  <text x="863" y="137" text-anchor="middle" fill="#78350f" font-size="9.8">Fairness gap &lt; 10⁻³</text>
+  <text x="863" y="154" text-anchor="middle" fill="#78350f" font-size="9.8">Residual ‖πG−π‖₁ &lt; 10⁻⁸</text>
+  <text x="863" y="171" text-anchor="middle" fill="#78350f" font-size="9.8">Hitting time h(maj→min)</text>
+  <text x="863" y="188" text-anchor="middle" fill="#78350f" font-size="9.8">Spectral mixing |λ₂(Ĝ_t)|</text>
+
+  <!-- Feedback Loop to t+1 -->
+  <path d="M 863 204 L 863 292 L 103 292 L 103 206" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arr-teal)"/>
+  <rect x="330" y="278" width="300" height="26" rx="13" fill="#0f766e"/>
+  <text x="480" y="295" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="700">Carry forward (P̂_t, π_t, Y_t) to time step t + 1</text>
+
+  <!-- Footer Note -->
+  <text x="480" y="332" text-anchor="middle" fill="#64748b" font-size="9.8">Zero deep neural networks · Pure sparse Markov linear algebra · Validated across 10 independent evolution seeds</text>
+</svg>
+</body>
+</html>

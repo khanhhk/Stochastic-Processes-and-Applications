@@ -1,0 +1,1 @@
+{"duration": 13.38048267364502, "input_args": {"seed": "42", "algorithm": "'local-delete'", "num_random_walks": "500", "max_len": "5000", "compute_truth": "True", "**": "{'graph_type': 'karate-club', 'node_strategy': 'first-last'}"}, "time": 1761224532.29798}

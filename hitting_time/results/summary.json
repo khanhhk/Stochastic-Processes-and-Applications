@@ -1,0 +1,243 @@
+{
+  "paper": "Haris, Spaeh, Dragazis & Tsourakakis (2025) - NeurIPS 2025",
+  "config": {
+    "seed": 42,
+    "n_pairs": 10,
+    "n_walks": 2000,
+    "cutoff_len": 200
+  },
+  "graphs": {
+    "karate-club": {
+      "nodes": 34,
+      "edges": 78,
+      "lambda2_abs": 0.889926,
+      "spectral_gap": 0.110074
+    },
+    "football": {
+      "nodes": 115,
+      "edges": 613,
+      "lambda2_abs": 0.863196,
+      "spectral_gap": 0.136804
+    },
+    "facebook-small": {
+      "nodes": 744,
+      "edges": 30023,
+      "lambda2_abs": 0.973431,
+      "spectral_gap": 0.026569
+    },
+    "communities-500": {
+      "nodes": 490,
+      "edges": 22745,
+      "lambda2_abs": 0.471028,
+      "spectral_gap": 0.528972
+    },
+    "facebook": {
+      "nodes": 4039,
+      "edges": 88234,
+      "lambda2_abs": 0.999163,
+      "spectral_gap": 0.000837
+    }
+  },
+  "fundamental_matrix_verification": {
+    "karate-club": {
+      "pair": [
+        2,
+        26
+      ],
+      "fundamental_matrix_ht": 99.03969567727913,
+      "exact_sparse_ht": 99.03969567727901,
+      "abs_diff": 1.1368683772161603e-13
+    },
+    "football": {
+      "pair": [
+        81,
+        114
+      ],
+      "fundamental_matrix_ht": 133.00800437147993,
+      "exact_sparse_ht": 133.0080043714802,
+      "abs_diff": 2.8421709430404007e-13
+    }
+  },
+  "aggregated": [
+    {
+      "graph": "karate-club",
+      "algorithm": "exact-sparse",
+      "mean_rel_error": 0.0,
+      "median_rel_error": 0.0,
+      "mean_samples": 0.0,
+      "mean_time_ms": 0.6844545132480562,
+      "mean_exact_ht": 61.08461993126277
+    },
+    {
+      "graph": "karate-club",
+      "algorithm": "local-delete",
+      "mean_rel_error": 0.022115065299083976,
+      "median_rel_error": 0.007584332233799113,
+      "mean_samples": 19562.0,
+      "mean_time_ms": 1.5568971633911133,
+      "mean_exact_ht": 61.08461993126277
+    },
+    {
+      "graph": "karate-club",
+      "algorithm": "cutoff",
+      "mean_rel_error": 0.12126563546461155,
+      "median_rel_error": 0.047495076636808284,
+      "mean_samples": 800000.0,
+      "mean_time_ms": 17.28949546813965,
+      "mean_exact_ht": 61.08461993126277
+    },
+    {
+      "graph": "karate-club",
+      "algorithm": "sampling",
+      "mean_rel_error": 0.02833119447189545,
+      "median_rel_error": 0.022482846851546796,
+      "mean_samples": 123852.1,
+      "mean_time_ms": 2.792024612426758,
+      "mean_exact_ht": 61.08461993126277
+    },
+    {
+      "graph": "football",
+      "algorithm": "exact-sparse",
+      "mean_rel_error": 0.0,
+      "median_rel_error": 0.0,
+      "mean_samples": 0.0,
+      "mean_time_ms": 1.418724050745368,
+      "mean_exact_ht": 145.20458013057024
+    },
+    {
+      "graph": "football",
+      "algorithm": "local-delete",
+      "mean_rel_error": 0.008230934811515763,
+      "median_rel_error": 0.006557597047475492,
+      "mean_samples": 23740.8,
+      "mean_time_ms": 2.849555015563965,
+      "mean_exact_ht": 145.20458013057024
+    },
+    {
+      "graph": "football",
+      "algorithm": "cutoff",
+      "mean_rel_error": 0.03413835472935704,
+      "median_rel_error": 0.032424972672032974,
+      "mean_samples": 800000.0,
+      "mean_time_ms": 17.631220817565918,
+      "mean_exact_ht": 145.20458013057024
+    },
+    {
+      "graph": "football",
+      "algorithm": "sampling",
+      "mean_rel_error": 0.019782009322186194,
+      "median_rel_error": 0.018730405480018055,
+      "mean_samples": 288865.3,
+      "mean_time_ms": 6.69856071472168,
+      "mean_exact_ht": 145.20458013057024
+    },
+    {
+      "graph": "facebook-small",
+      "algorithm": "exact-sparse",
+      "mean_rel_error": 0.0,
+      "median_rel_error": 0.0,
+      "mean_samples": 0.0,
+      "mean_time_ms": 38.773233408574015,
+      "mean_exact_ht": 1819.4617301589901
+    },
+    {
+      "graph": "facebook-small",
+      "algorithm": "local-delete",
+      "mean_rel_error": 0.006899925794205834,
+      "median_rel_error": 0.006512139151923694,
+      "mean_samples": 119657.8,
+      "mean_time_ms": 36.7565393447876,
+      "mean_exact_ht": 1819.4617301589901
+    },
+    {
+      "graph": "facebook-small",
+      "algorithm": "cutoff",
+      "mean_rel_error": 0.014269913619287328,
+      "median_rel_error": 0.01411433749512301,
+      "mean_samples": 800000.0,
+      "mean_time_ms": 39.21773433685303,
+      "mean_exact_ht": 1819.4617301589901
+    },
+    {
+      "graph": "facebook-small",
+      "algorithm": "sampling",
+      "mean_rel_error": 0.01613143080425977,
+      "median_rel_error": 0.01328451420172286,
+      "mean_samples": 3609891.0,
+      "mean_time_ms": 90.73891639709473,
+      "mean_exact_ht": 1819.4617301589901
+    },
+    {
+      "graph": "communities-500",
+      "algorithm": "exact-sparse",
+      "mean_rel_error": 0.0,
+      "median_rel_error": 0.0,
+      "mean_samples": 0.0,
+      "mean_time_ms": 32.747415197081864,
+      "mean_exact_ht": 1153.7026845980677
+    },
+    {
+      "graph": "communities-500",
+      "algorithm": "local-delete",
+      "mean_rel_error": 0.0028283707848154446,
+      "median_rel_error": 0.002075585623983199,
+      "mean_samples": 13061.2,
+      "mean_time_ms": 21.335315704345703,
+      "mean_exact_ht": 1153.7026845980677
+    },
+    {
+      "graph": "communities-500",
+      "algorithm": "cutoff",
+      "mean_rel_error": 0.01702543192347161,
+      "median_rel_error": 0.00866472407528648,
+      "mean_samples": 800000.0,
+      "mean_time_ms": 34.813690185546875,
+      "mean_exact_ht": 1153.7026845980677
+    },
+    {
+      "graph": "communities-500",
+      "algorithm": "sampling",
+      "mean_rel_error": 0.021078298381288985,
+      "median_rel_error": 0.022540329823344092,
+      "mean_samples": 2294136.7,
+      "mean_time_ms": 64.75334167480469,
+      "mean_exact_ht": 1153.7026845980677
+    },
+    {
+      "graph": "facebook",
+      "algorithm": "exact-sparse",
+      "mean_rel_error": 0.0,
+      "median_rel_error": 0.0,
+      "mean_samples": 0.0,
+      "mean_time_ms": 166.88502909382805,
+      "mean_exact_ht": 25743.3055720864
+    },
+    {
+      "graph": "facebook",
+      "algorithm": "local-delete",
+      "mean_rel_error": 0.00804406136471112,
+      "median_rel_error": 0.004952174157535315,
+      "mean_samples": 1358324.6,
+      "mean_time_ms": 225.30829906463623,
+      "mean_exact_ht": 25743.3055720864
+    },
+    {
+      "graph": "facebook",
+      "algorithm": "cutoff",
+      "mean_rel_error": 0.05541562484774727,
+      "median_rel_error": 0.04180229909403356,
+      "mean_samples": 800000.0,
+      "mean_time_ms": 92.5196886062622,
+      "mean_exact_ht": 25743.3055720864
+    },
+    {
+      "graph": "facebook",
+      "algorithm": "sampling",
+      "mean_rel_error": 0.05594555898550291,
+      "median_rel_error": 0.05056727403436046,
+      "mean_samples": 4946875.3,
+      "mean_time_ms": 168.2886838912964,
+      "mean_exact_ht": 25743.3055720864
+    }
+  ]
+}

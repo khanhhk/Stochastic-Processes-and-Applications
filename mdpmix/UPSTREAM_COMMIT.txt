@@ -1,0 +1,4 @@
+Repository: https://github.com/hetankevin/mdpmix.git
+Commit: e8da64d0b2e2c57051362f2a7f2db2f95ea90238
+Paper: Kausik, C., Tan, K., & Tewari, A. (2023). Learning Mixtures of Markov Chains and MDPs. ICML 2023 (Short Oral, PMLR 202, arXiv:2211.09403).
+Note: Made optional TensorFlow import non-fatal in mcmix/subspace.py and mcmix/clustering.py so pure-NumPy/Numba paths run without TensorFlow.

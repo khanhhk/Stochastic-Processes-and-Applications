@@ -1,0 +1,1 @@
+{"duration": 0.9223065376281738, "input_args": {"seed": "42", "algorithm": "'cutoff'", "num_random_walks": "500", "max_len": "1000", "compute_truth": "True", "**": "{'erdos_renyi_p': 0.2, 'graph_type': 'erdos-renyi', 'n': 50, 'node_strategy': 'first-last'}"}, "time": 1761224533.2279081}

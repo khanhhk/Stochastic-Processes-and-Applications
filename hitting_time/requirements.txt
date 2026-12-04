@@ -1,0 +1,15 @@
+# Core dependencies
+networkx>=2.5
+numpy>=1.19.0
+scipy>=1.5.0
+
+# Data handling
+pandas>=1.1.0
+datasets>=2.0.0
+
+# Visualization
+matplotlib>=3.3.0
+
+# Performance optimization
+numba>=0.53.0
+joblib>=1.0.0
